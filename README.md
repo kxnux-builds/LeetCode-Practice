@@ -222,7 +222,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Count Islands With Total Value Divisible by K | https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/description/ | ✅ |
 | Minimum Moves to Equal Array Elements | https://leetcode.com/problems/minimum-moves-to-equal-array-elements/description/ | ✅ |
 | Minimum Average Difference | https://leetcode.com/problems/minimum-average-difference/description/ | ✅ |
-
+| Minimum Number of Food Buckets to Feed the Hamsters | https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

@@ -223,6 +223,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Minimum Moves to Equal Array Elements | https://leetcode.com/problems/minimum-moves-to-equal-array-elements/description/ | ✅ |
 | Minimum Average Difference | https://leetcode.com/problems/minimum-average-difference/description/ | ✅ |
 | Minimum Number of Food Buckets to Feed the Hamsters | https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/ | ✅ |
+| Replace Elements in an Array | https://leetcode.com/problems/replace-elements-in-an-array/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

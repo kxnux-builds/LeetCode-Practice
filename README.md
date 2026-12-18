@@ -226,7 +226,6 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Replace Elements in an Array | https://leetcode.com/problems/replace-elements-in-an-array/description/ | ✅ |
 | Subsequence After One Replacement | https://leetcode.com/problems/subsequence-after-one-replacement/description/ | ✅ |
 | Maximum Product of Three Elements After One Replacement | https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/ | ✅ |
-
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard
@@ -259,6 +258,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Reverse Nodes in k-Group | https://leetcode.com/problems/reverse-nodes-in-k-group/description/ | ✅ |
 | Critical Connections in a Network | https://leetcode.com/problems/critical-connections-in-a-network/description/ | ✅ |
 | Remove Invalid Parentheses | https://leetcode.com/problems/remove-invalid-parentheses/description/ | ✅ |
+| Count Fertile Pyramids in a Land | https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ---

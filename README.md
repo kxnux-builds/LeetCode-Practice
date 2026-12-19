@@ -226,6 +226,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Replace Elements in an Array | https://leetcode.com/problems/replace-elements-in-an-array/description/ | ✅ |
 | Subsequence After One Replacement | https://leetcode.com/problems/subsequence-after-one-replacement/description/ | ✅ |
 | Maximum Product of Three Elements After One Replacement | https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/ | ✅ |
+| Find All Groups of Farmland | https://leetcode.com/problems/find-all-groups-of-farmland/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

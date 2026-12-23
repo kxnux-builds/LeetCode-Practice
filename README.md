@@ -229,6 +229,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Maximum Product of Three Elements After One Replacement | https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/ | ✅ |
 | Find All Groups of Farmland | https://leetcode.com/problems/find-all-groups-of-farmland/description/ | ✅ |
 | Longest Non-Decreasing Subarray After Replacing at Most One Element | https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/ | ✅ |
+| Longest Arithmetic Sequence After Changing at Most One Element | https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

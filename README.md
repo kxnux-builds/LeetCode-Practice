@@ -98,6 +98,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Create Grid With Exactly One Path | https://leetcode.com/problems/create-grid-with-exactly-one-path/description/ | ✅ |
 | Find the Distance Value Between Two Arrays | https://leetcode.com/problems/find-the-distance-value-between-two-arrays/description/ | ✅ |
 | Next Greater Element I | https://leetcode.com/problems/next-greater-element-i/description/ | ✅ |
+| Check If String Is a Prefix of Array | https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🟡 Medium

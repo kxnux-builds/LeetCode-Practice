@@ -230,6 +230,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Find All Groups of Farmland | https://leetcode.com/problems/find-all-groups-of-farmland/description/ | ✅ |
 | Longest Non-Decreasing Subarray After Replacing at Most One Element | https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/ | ✅ |
 | Longest Arithmetic Sequence After Changing at Most One Element | https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/description/ | ✅ |
+| Count Subarrays With Exactly Two Equal Endpoints | https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

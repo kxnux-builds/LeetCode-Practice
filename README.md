@@ -99,6 +99,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Find the Distance Value Between Two Arrays | https://leetcode.com/problems/find-the-distance-value-between-two-arrays/description/ | ✅ |
 | Next Greater Element I | https://leetcode.com/problems/next-greater-element-i/description/ | ✅ |
 | Check If String Is a Prefix of Array | https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/description/ | ✅ |
+| Sum of Subarray Extremum Ratios I | https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🟡 Medium

@@ -233,6 +233,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Longest Non-Decreasing Subarray After Replacing at Most One Element | https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/ | ✅ |
 | Longest Arithmetic Sequence After Changing at Most One Element | https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/description/ | ✅ |
 | Count Subarrays With Exactly Two Equal Endpoints | https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/description/ | ✅ |
+| Maximum Score With Switching and Decay Penalties I | https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

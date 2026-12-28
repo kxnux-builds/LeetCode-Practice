@@ -234,6 +234,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Longest Arithmetic Sequence After Changing at Most One Element | https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/description/ | ✅ |
 | Count Subarrays With Exactly Two Equal Endpoints | https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/description/ | ✅ |
 | Maximum Score With Switching and Decay Penalties I | https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/description/ | ✅ |
+| Sum of Subarray Ranges | https://leetcode.com/problems/sum-of-subarray-ranges/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

@@ -235,6 +235,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Count Subarrays With Exactly Two Equal Endpoints | https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/description/ | ✅ |
 | Maximum Score With Switching and Decay Penalties I | https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/description/ | ✅ |
 | Sum of Subarray Ranges | https://leetcode.com/problems/sum-of-subarray-ranges/description/ | ✅ |
+| Minimum Cost For Tickets | https://leetcode.com/problems/minimum-cost-for-tickets/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard

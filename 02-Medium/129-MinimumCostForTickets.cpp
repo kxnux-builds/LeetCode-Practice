@@ -1,5 +1,5 @@
 /*
-Problem: 983. Minimum Cost For Tickets
+Problem: Minimum Cost For Tickets
 Link: https://leetcode.com/problems/minimum-cost-for-tickets/description/
 Difficulty: Medium
 Topic: Array, Dynamic Programming

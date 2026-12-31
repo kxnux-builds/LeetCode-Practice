@@ -270,6 +270,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Critical Connections in a Network | https://leetcode.com/problems/critical-connections-in-a-network/description/ | ✅ |
 | Remove Invalid Parentheses | https://leetcode.com/problems/remove-invalid-parentheses/description/ | ✅ |
 | Count Fertile Pyramids in a Land | https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/ | ✅ |
+| Check if an Original String Exists Given Two Encoded Strings | https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/ | ✅ |
 | New Problem | [Link]() | ❌ |
 
 ---

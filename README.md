@@ -237,6 +237,7 @@ Each solution includes **code, approach explanation, and complexity analysis**.
 | Sum of Subarray Ranges | https://leetcode.com/problems/sum-of-subarray-ranges/description/ | ✅ |
 | Minimum Cost For Tickets | https://leetcode.com/problems/minimum-cost-for-tickets/description/ | ✅ |
 | Sum of Subarray Minimums | https://leetcode.com/problems/sum-of-subarray-minimums/description/ | ✅ |
+
 | New Problem | [Link]() | ❌ |
 
 ### 🔴 Hard
